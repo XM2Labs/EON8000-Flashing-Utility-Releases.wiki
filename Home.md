@@ -3,11 +3,11 @@
 
 ## How to Update TGS Firmware
 ### Tools Required:
-• TGS
-• TGS Input Lead
-• Ethernet Cable
-• Linux/Windows PC with EON800 Flashing Utility
-• EON800 TGS firmware binary (eon800-gpcu-pcb-X.X.bin)
+- TGS
+- TGS Input Lead
+- Ethernet Cable
+- Linux/Windows PC with EON800 Flashing Utility
+- EON800 TGS firmware binary (eon800-gpcu-pcb-X.X.bin)
 
 ### Instructions:
 - Download the latest version of the EON800 TGS Firmware from the Releases section on
