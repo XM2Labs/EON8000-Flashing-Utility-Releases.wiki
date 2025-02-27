@@ -37,38 +37,33 @@ prompted with a notification shown below
 bottom of the screen
 
 
-How to Update APU Firmware
-Tools Required:
-• TGS
-• TGS Input Lead
-• Ethernet Cable
-• Linux/Windows PC with EON800 Flashing Utility
-• EON800 APU
-• 2x EON800 Backup Batteries
-• Fiber patch cable
-• EON800 APU firmware binary (eon800-apu-firmware-X.X.bin)
+## How to Update APU Firmware
+### Tools Required:
+- TGS
+- TGS Input Lead
+- Ethernet Cable
+- Linux/Windows PC with EON800 Flashing Utility
+- EON800 APU
+- 2x EON800 Backup Batteries
+- Fiber patch cable
+- EON800 APU firmware binary (eon800-apu-firmware-X.X.bin)
 
-Instructions:
-Plug in TGS to 240V power
-Connect TGS fiber port to APU fiber port using the fiber patch cable
-Connect the PC to the TGS with the ethernet cable
-Note: Make sure your PC is still set to the same network settings as used before to update
-the TGS (IP Address of 192.168.2.10 and subnet mask of 255.255.255.0)
-While pressing in the 3 buttons on the TGS, power the TGS on
-Note: This will boot the TGS into bootloader mode which is required for APU flashing
-Open up the EON800 Flashing Utility on the PC
-Power on the APU with the 2 backup batteries
-The flashing utility should now show both the TGS and the APU are connected
-Note: The APU HV LED should be flashing twice per second to indicate that it is in
-bootloader mode. If the HV LED is doing a short flash once every 3 seconds than the APU
-has jumped to the main firmware and needs to be power cycled to get back into bootloader
+### Instructions:
+- Plug in TGS to 240V power
+- Connect TGS fiber port to APU fiber port using the fiber patch cable
+- Connect the PC to the TGS with the ethernet cable
+- Note: Make sure your PC is still set to the same network settings as used before to update the TGS (IP Address of 192.168.2.10 and subnet mask of 255.255.255.0)
+- While pressing in the 3 buttons on the TGS, power the TGS on
+- Note: This will boot the TGS into bootloader mode which is required for APU flashing
+- Open up the EON800 Flashing Utility on the PC
+- Power on the APU with the 2 backup batteries
+- The flashing utility should now show both the TGS and the APU are connected
+- Note: The APU HV LED should be flashing twice per second to indicate that it is in bootloader mode. If the HV LED is doing a short flash once every 3 seconds than the APU has jumped to the main firmware and needs to be power cycled to get back into bootloader
 mode
-Select the APU from the device drop down menu
-Select the APU firmware binary by clicking the “Select Firmware” button
-Click the “Flash” button to begin flashing the new firmware binary
-After about 5 seconds the flashing should be complete and pop up with a message saying
-it has been flashed
-Close the EON800 Flashing Utility before powering off the APU and TGS
-Note: This is because if the APU receives any messages from the Flashing Utility while still
-in bootloader mode, it will stay in bootloader mode until it is power cycled
-You can now safely turn off the TGS and APU
+- Select the APU from the device drop down menu
+- Select the APU firmware binary by clicking the “Select Firmware” button
+- Click the “Flash” button to begin flashing the new firmware binary
+- After about 5 seconds the flashing should be complete and pop up with a message saying it has been flashed
+- Close the EON800 Flashing Utility before powering off the APU and TGS
+- Note: This is because if the APU receives any messages from the Flashing Utility while still in bootloader mode, it will stay in bootloader mode until it is power cycled
+- You can now safely turn off the TGS and APU
