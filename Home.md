@@ -1,39 +1,39 @@
-EON800 Firmware Update Procedures
+# EON800 Firmware Update Procedures
 
 
-How to Update TGS Firmware
-Tools Required:
+## How to Update TGS Firmware
+### Tools Required:
 • TGS
 • TGS Input Lead
 • Ethernet Cable
 • Linux/Windows PC with EON800 Flashing Utility
 • EON800 TGS firmware binary (eon800-gpcu-pcb-X.X.bin)
 
-Instructions:
-Download the latest version of the EON800 TGS Firmware from the Releases section on
+### Instructions:
+- Download the latest version of the EON800 TGS Firmware from the Releases section on
 the EON800 release page (TBD)
-Plug the TGS input lead into the TGS
-Connect the PC to the TGS by plugging in the ethernet cable
-Hold down the 3 user buttons on the front of the TGS under the LCD screen
-While holding down the 3 user buttons, turn on the TGS
-The TGS should boot into bootloader mode which is indicated by the status LED above the
+- Plug the TGS input lead into the TGS
+- Connect the PC to the TGS by plugging in the ethernet cable
+- Hold down the 3 user buttons on the front of the TGS under the LCD screen
+- While holding down the 3 user buttons, turn on the TGS
+- The TGS should boot into bootloader mode which is indicated by the status LED above the
 LCD screen rapidly flashing red, orange, and green
-Ensure that the connected PC is on the correct network by setting the IP address of the PC
+- Ensure that the connected PC is on the correct network by setting the IP address of the PC
 to 192.168.2.10 and the subnet mask is 255.255.255.0
-Open the EON800 Flashing Utility application on the PC
-On the flashing utility, it should show the TGS is connected and should automatically
+- Open the EON800 Flashing Utility application on the PC
+- On the flashing utility, it should show the TGS is connected and should automatically
 select the TGS in the device selection drop down as show below
-Click the “Select Firmware” box and navigate to where you downloaded the EON800 TGS
+- Click the “Select Firmware” box and navigate to where you downloaded the EON800 TGS
 firmware file and select it
-The “Select Firmware” box should now show the name of the firmware version you
+- The “Select Firmware” box should now show the name of the firmware version you
 selected as shown below
-Click the “Flash” button to begin the flashing procedure
-Note: the flashing LED will slow down during the flashing procedure
-After about 30 seconds, the flashing procedures should be completed and you will be
+- Click the “Flash” button to begin the flashing procedure
+- Note: the flashing LED will slow down during the flashing procedure
+- After about 30 seconds, the flashing procedures should be completed and you will be
 prompted with a notification shown below
-Click “OK” exit the flashing utility
-Turn the TGS off, wait 5 seconds, then turn it back on again
-The TGS should boot up with the EON800 logo and show the new version number at the
+- Click “OK” exit the flashing utility
+- Turn the TGS off, wait 5 seconds, then turn it back on again
+- The TGS should boot up with the EON800 logo and show the new version number at the
 bottom of the screen
 
 
