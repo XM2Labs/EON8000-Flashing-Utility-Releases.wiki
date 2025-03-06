@@ -11,7 +11,7 @@
 
 ### Instructions:
 - Download the latest version of the EON800 TGS Firmware from the Releases section on
-the EON800 release page (TBD)
+the EON800 release page (https://github.com/XM2Labs/EON800-TGS-Firmware-Releases)
 - Plug the TGS input lead into the TGS
 - Connect the PC to the TGS by plugging in the ethernet cable
 - Hold down the 3 user buttons on the front of the TGS under the LCD screen
@@ -19,7 +19,7 @@ the EON800 release page (TBD)
 - The TGS should boot into bootloader mode which is indicated by the status LED above the
 LCD screen rapidly flashing red, orange, and green
 - Ensure that the connected PC is on the correct network by setting the IP address of the PC
-to 192.168.2.10 and the subnet mask is 255.255.255.0
+to 192.168.2.10 and the subnet mask to 255.255.255.0
 - Open the EON800 Flashing Utility application on the PC
 - On the flashing utility, it should show the TGS is connected and should automatically
 select the TGS in the device selection drop down as show below
@@ -49,6 +49,7 @@ bottom of the screen
 - EON800 APU firmware binary (eon800-apu-firmware-X.X.bin)
 
 ### Instructions:
+- Download the latest EON800 APU firmware (https://github.com/XM2Labs/EON800-APU-Firmware-Releases)
 - Plug in TGS to 240V power
 - Connect TGS fiber port to APU fiber port using the fiber patch cable
 - Connect the PC to the TGS with the ethernet cable
